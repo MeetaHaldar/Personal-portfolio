@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meeta Haldar | Full Stack MERN Developer &amp; AI Automation Engineer</title>
+    <meta
+      name="description"
+      content="Meeta Haldar is a Full Stack MERN and Next.js developer who builds production web apps and AI-powered automations with n8n and the Claude and OpenAI APIs. Available for full-time, part-time, freelance and remote work."
+    />
+    <meta name="theme-color" content="#0B0D12" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Meeta Haldar | Full Stack MERN Developer &amp; AI Automation Engineer" />
+    <meta
+      property="og:description"
+      content="I build production web apps and AI-powered automations that remove manual work. Available for full-time, part-time, freelance and remote work."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Meeta Haldar | Full Stack MERN Developer &amp; AI Automation Engineer" />
+    <meta
+      name="twitter:description"
+      content="I build production web apps and AI-powered automations that remove manual work."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <script>
+      // Apply the saved theme before first paint to avoid a flash. Dark is the default.
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          var dark = t ? t === "dark" : true;
+          document.documentElement.classList.toggle("dark", dark);
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute("content", dark ? "#0B0D12" : "#F8FAFC");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

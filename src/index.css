@@ -1,0 +1,112 @@
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens: RGB triplets so Tailwind opacity modifiers work. */
+:root {
+  --bg: 248 250 252;
+  --surface: 255 255 255;
+  --border: 214 219 228;
+  --fg: 15 23 42;
+  --muted: 71 85 105;
+  --accent: 15 118 110;
+  --accent-text: 15 118 110;
+  --accent-fg: 255 255 255;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: 11 13 18;
+  --surface: 20 23 31;
+  --border: 38 43 55;
+  --fg: 232 235 241;
+  --muted: 154 163 178;
+  --accent: 45 212 191;
+  --accent-text: 45 212 191;
+  --accent-fg: 11 13 18;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-bg font-sans text-fg antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+    outline-style: solid;
+  }
+  ::selection {
+    background: rgb(var(--accent) / 0.3);
+  }
+}
+
+@layer components {
+  .label-mono {
+    @apply font-mono text-xs uppercase tracking-widest text-accent-text;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-surface;
+  }
+  .card-hover {
+    @apply transition duration-200 hover:-translate-y-1 hover:border-accent/60 motion-reduce:transition-none motion-reduce:hover:translate-y-0;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition duration-150 motion-reduce:transition-none;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-accent-fg hover:brightness-110;
+  }
+  .btn-outline {
+    @apply btn border border-line bg-surface text-fg hover:border-accent hover:text-accent-text;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-md border border-line bg-bg px-2.5 py-1 font-mono text-xs text-muted;
+  }
+}
+
+/* Workflow graph animation */
+.wf-flow {
+  stroke-dasharray: 6 8;
+  animation: wf-dash 1.4s linear infinite;
+}
+.wf-node {
+  animation: wf-glow 7s ease-in-out infinite;
+}
+@keyframes wf-dash {
+  to {
+    stroke-dashoffset: -14;
+  }
+}
+@keyframes wf-glow {
+  0%,
+  100% {
+    stroke: rgb(var(--border));
+    filter: none;
+  }
+  4%,
+  12% {
+    stroke: rgb(var(--accent));
+    filter: drop-shadow(0 0 6px rgb(var(--accent) / 0.55));
+  }
+  28% {
+    stroke: rgb(var(--border));
+    filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wf-flow,
+  .wf-node {
+    animation: none;
+  }
+}
