@@ -97,41 +97,49 @@ export const profile: Profile = {
   // TODO: fill in all 4 projects. Cover images go in public/projects/<slug>/cover.png
   projects: [
     {
-      slug: "project-1",
-      title: "TODO: Project 1 name",
-      pitch: "TODO: one-line description",
-      problem: "TODO",
-      built: "TODO",
-      result: "TODO",
-      stack: ["TODO"],
+      slug: "room-scholars",
+      title: "Room Scholars",
+      pitch: "A global student accommodation platform with verified listings across the UK, Australia, New Zealand, Canada and Europe.",
+      problem:
+        "International students struggle to find safe, affordable housing near their university, often dealing with long email chains, hidden charges and unverified listings.",
+      built:
+        "A booking platform where students browse verified properties, compare room types (studios, en-suite rooms, shared and private apartments), and secure a place in three steps. It also includes a blog, a referral program with account credit, and 24/7 support chat.",
+      result:
+        "Live in production, with a 4.8 rating from 10K+ students across multiple countries.",
+      stack: ["React", "Node.js", "MongoDB"], // TODO: confirm the actual stack
       tags: ["MERN"], // any of: "MERN" | "Next.js" | "AI / Automation"
-      liveUrl: "", // TODO
+      liveUrl: "https://www.roomscholars.com/",
       githubUrl: "", // TODO
       featured: true,
     },
     {
-      slug: "project-2",
-      title: "TODO: Project 2 name",
-      pitch: "TODO: one-line description",
-      problem: "TODO",
-      built: "TODO",
-      result: "TODO",
-      stack: ["TODO"],
+      slug: "dayflow",
+      title: "DayFlow",
+      pitch: "An all-in-one daily planner that combines tasks, habits, goals, health, notes, diary and reminders in one installable app.",
+      problem:
+        "People juggle separate apps for to-dos, habit tracking, journaling and reminders, which scatters their data and makes it hard to see progress.",
+      built:
+        "Eight connected tools: tasks (list, Kanban and calendar views), habits with streaks and a yearly heatmap, goals that update from linked habits and tasks, health tracking, rich-text notes, a PIN-protected diary, timezone-aware reminders (push, email, in-app), and reports with PDF/CSV export. It is a Progressive Web App with Google sign-in, bcrypt-hashed passwords, per-account data scoping, and data export and delete.",
+      result:
+        "Deployed and free to use, installable on iOS, Android and desktop, with an offline fallback page.",
+      stack: ["Next.js", "React", "PWA"], // TODO: confirm the actual stack (database, auth, etc.)
       tags: ["Next.js"],
-      liveUrl: "", // TODO
+      liveUrl: "https://dayflow-neon-two.vercel.app/",
       githubUrl: "", // TODO
       featured: true,
     },
     {
-      slug: "project-3",
-      title: "TODO: Project 3 name",
-      pitch: "TODO: one-line description",
-      problem: "TODO",
-      built: "TODO",
-      result: "TODO",
-      stack: ["TODO"],
-      tags: ["AI / Automation"],
-      liveUrl: "", // TODO
+      slug: "stockly",
+      title: "Stockly",
+      pitch: "An inventory management system for purchases, sales, warehouses, barcodes and invoices in one place.",
+      problem:
+        "Businesses that track stock, purchases, sales and invoices in separate spreadsheets and tools end up with mismatched counts and slow billing.",
+      built:
+        "A web app that manages purchases and sales, stock across warehouses, barcodes and invoices from a single dashboard.",
+      result: "Deployed and live on Render.", // TODO: add real usage numbers or outcomes if you have them
+      stack: ["React", "Vite", "Node.js"], // TODO: confirm the actual stack (backend, database, etc.)
+      tags: ["MERN"], // any of: "MERN" | "Next.js" | "AI / Automation"
+      liveUrl: "https://inventory-management-system-1-hk2p.onrender.com/",
       githubUrl: "", // TODO
       featured: true,
     },
@@ -230,15 +238,15 @@ export const profile: Profile = {
       period: "TODO: start year – graduation year", // TODO: e.g. "2019 – 2023"
     },
     {
-      degree: "Class XII",
-      institution: "TODO: school name, board", // TODO
-      detail: "TODO: percentage", // TODO
+      degree: "Class XII (PCMB)",
+      institution: "RSKV Laxmi Nagar, Delhi", // TODO: add board, e.g. "· CBSE"
+      detail: "82%",
       period: "TODO: year", // TODO
     },
     {
       degree: "Class X",
-      institution: "TODO: school name, board", // TODO
-      detail: "TODO: percentage", // TODO
+      institution: "SKV Geeta Colony, Block 13, New Delhi 110031", // TODO: add board, e.g. "· CBSE"
+      detail: "80%",
       period: "TODO: year", // TODO
     },
   ],
