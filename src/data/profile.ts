@@ -144,15 +144,17 @@ export const profile: Profile = {
       featured: true,
     },
     {
-      slug: "project-4",
-      title: "TODO: Project 4 name",
-      pitch: "TODO: one-line description",
-      problem: "TODO",
-      built: "TODO",
-      result: "TODO",
-      stack: ["TODO"],
+      slug: "hrms",
+      title: "HRMS",
+      pitch: "A multi-company HR management system covering employees, attendance, leave, payroll and payslips in one dashboard.",
+      problem:
+        "Small and mid-sized companies run attendance, leave and salary in spreadsheets and chat threads, which leads to manual errors, delayed payslips and no single view of the workforce.",
+      built:
+        "A web app with role-based access (platform admin, company admin, employee) and company-level multi-tenancy with plans and subscriptions. It includes employee, department and designation management, daily check-in/check-out with monthly summaries and attendance regularization, leave types, balances and approval workflows, holiday calendars, salary components, payroll with payslip generation and mark-as-paid, a document manager with folders and trash/restore, and light/dark themes. Authentication uses login with token refresh, forgot/reset password and change password.",
+      result: "Deployed and live on Render.", // TODO: add real usage numbers or outcomes if you have them
+      stack: ["React", "Vite", "Node.js", "REST APIs", "JWT"], // TODO: confirm the actual stack (backend, database, etc.)
       tags: ["MERN"],
-      liveUrl: "", // TODO
+      liveUrl: "https://hrms-z5xq.onrender.com/",
       githubUrl: "", // TODO
       featured: true,
     },
